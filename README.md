@@ -12,4 +12,4 @@
 ![](https://streak-stats.demolab.com/?user=shruti-mehra&theme=dark&hide_border=true)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=shruti-mehra&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<br><br>✅ **Pre-Joining Readiness:** My development environment, workspace, and power backup are all set up and ready for onboarding!
